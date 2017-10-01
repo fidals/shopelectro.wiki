@@ -1,1 +1,3 @@
 Welcome to the shopelectro wiki!
+
+Second message for diff
